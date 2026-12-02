@@ -7,7 +7,7 @@ import java.awt.*;
 public class Lab_week10 {
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> {
+        
             JFrame frame = new JFrame("Workshop Registration");
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             frame.setSize(720, 340);
@@ -136,6 +136,6 @@ public class Lab_week10 {
             frame.add(leftPanel);
             frame.add(rightPanel);
             frame.setVisible(true);
-        });
+        
     }
 }
